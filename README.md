@@ -1,35 +1,34 @@
 # Hotel Management System
 
-Täielik **täis-stack hotelli haldussüsteem**, mille eesmärk on näidata reaalse elu backend + frontend + andmebaasi integratsiooni.
+A complete **full-stack hotel management system** designed to demonstrate real-world backend + frontend + database integration.
 
 ---
 
-## **Funktsionaalsus**
+## **Functionality**
 
-### **Kliendi vaade**
-- Broneeringu tegemine
-- Broneeringute vaatamine
-- Arve vaatamine
-- (Võimalus hiljem tellimusi lisada ja makseid teha)
+### **Client View**
+- Create a booking
+- View bookings
+- View bills
+- (Optionally add orders and make payments in the future)
 
-### **Töötaja / admin vaade**
+### **Employee / Admin View**
 - Check-in / check-out
-- Kliendi haldus
-- Töötajate haldus
-- Tuba / kategooriate haldus
-- Tellimuste haldus
-- Arvete genereerimine ja maksete registreerimine
+- Manage customers
+- Manage employees
+- Manage rooms / categories
+- Manage orders
+- Generate bills and record payments
 
 ---
 
-## **Tehnoloogiad**
+## **Technologies**
 - **Backend:** ASP.NET Core Web API
 - **Frontend:** Vue.js + TypeScript
-- **Andmebaas:** PostgreSQL (Docker konteineris)
+- **Database:** PostgreSQL (Docker container)
 - **ORM:** Entity Framework Core
-- **Muud tööriistad:** Docker
+- **Other Tools:** Docker
 
 ---
 
-## **Projektistruktuur**
-
+## **Project Structure**
