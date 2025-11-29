@@ -31,4 +31,7 @@ A complete **full-stack hotel management system** designed to demonstrate real-w
 
 ---
 
-## **Project Structure**
+## Database Structure
+
+You can view the full database diagram here:  
+https://dbdiagram.io/e/692b181ed6676488bae5e342/692b2094d6676488bae68cc3
