@@ -1,0 +1,17 @@
+version: '3.9'
+
+services:
+  db:
+    image: postgres:16
+    container_name: hotel-db
+    environment:
+      POSTGRES_USER: hotel_user
+      POSTGRES_PASSWORD: hotel_pass
+      POSTGRES_DB: hotel
+    ports:
+      - "5432:5432"
+    volumes:
+      - hotel-data:/var/lib/postgresql/data
+
+volumes:
+  hotel-data:

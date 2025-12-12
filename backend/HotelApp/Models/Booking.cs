@@ -23,7 +23,8 @@ namespace HotelApp.Models
         public Customer Customer { get; set; } 
 
         public int EmployeeId { get; set; }
-        [ForeignKey(nameof(Employee))]
+
+        [ForeignKey(nameof(EmployeeId))]
         public Employee Employee { get; set; } 
 
         public DateTime PlannedCheckIn { get; set; }

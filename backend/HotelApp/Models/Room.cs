@@ -1,4 +1,5 @@
 ﻿using System.ComponentModel.DataAnnotations.Schema;
+using Microsoft.EntityFrameworkCore;
 
 namespace HotelApp.Models
 {
@@ -10,8 +11,9 @@ namespace HotelApp.Models
             Occupied
         }
 
+        
+        [PrimaryKey]
         public int Id { get; set; }
-        public int RoomNumber { get; set; }
         public int CategoryId { get; set; }
         [ForeignKey(nameof(CategoryId))]
         public RoomCategory RoomCategory { get; set; }
